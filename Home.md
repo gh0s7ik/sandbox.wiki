@@ -5,7 +5,7 @@ text text text
 
 ## hdr 2
 more text, even more text
-[link text](sfsff)
+[link text](https://github.com/gh0s7ik/sandbox/wiki/second-page#parapraph-2)
 and more lines
 and more
 
