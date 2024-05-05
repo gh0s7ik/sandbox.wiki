@@ -2,6 +2,7 @@ Preved
 
 # hdr 1
 text text text 
+[[link|ref]]
 
 ## hdr 2
 more text, even more text
@@ -21,4 +22,8 @@ blabla
 2. werwerwerwr
 
 > quote
+
+----
+|sdfsfsdfsdfsd|
+
 
