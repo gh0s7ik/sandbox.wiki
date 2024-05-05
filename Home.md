@@ -5,6 +5,7 @@ text text text
 
 ## hdr 2
 more text, even more text
+[link text](sfsff)
 and more lines
 and more
 
